@@ -23,6 +23,10 @@ menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setM
 
 // Package buttons: go to Stripe checkout when a link is configured, otherwise pre-fill the contact form
 const INTEREST = {
+  "music-video": "Music video",
+  "brand-video": "Brand / company video",
+  photography: "Photography",
+  editing: "Video editing",
   audit: "Free Instagram audit",
   "growth-plan": "Growth Plan ($497 one-time)",
   starter: "Starter ($997/mo)",

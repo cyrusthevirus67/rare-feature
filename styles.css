@@ -862,3 +862,17 @@ body::after { content: ""; position: fixed; inset: 0; z-index: 300; pointer-even
 .page:has(> .ghero), .page:has(> .article) { padding: 0; min-height: 0; }
 .nav__links a, .nav__login, .nav__cta { white-space: nowrap; } @media (max-width: 1280px) { .nav__society { display: none; } }
 .article__back { display: table; } .lnk { padding-inline: 64px; }
+
+/* ---- Media repositioning ---- */
+.who--3 { grid-template-columns: repeat(3, 1fr); }
+.who--3 .who__card { min-height: 560px; }
+.who--3 .who__card h3 { font-size: clamp(2rem, 2.8vw, 2.7rem); }
+@media (max-width: 1000px) { .who--3 { grid-template-columns: 1fr; } .who--3 .who__card { min-height: 460px; } }
+.quotes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.quote { display: flex; flex-direction: column; gap: 8px; padding: 28px 26px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); text-decoration: none; transition: border-color .3s, transform .3s var(--ease); }
+.quote:hover { border-color: var(--red); transform: translateY(-5px); }
+.quote h3 { font: 400 1.9rem/1 var(--display); text-transform: uppercase; margin: 0 0 4px; }
+.quote p { color: var(--muted); margin: 0 0 18px; }
+.quote span { margin-top: auto; font-weight: 600; color: var(--red); }
+@media (max-width: 1000px) { .quotes { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .quotes { grid-template-columns: 1fr; } }

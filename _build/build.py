@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = Path(__file__).resolve().parent / "pages"
 SITE = "https://rarefeature.com"
-V = {"css": 22, "js": 14, "config": 14, "calendly": 1, "portal_css": 5, "core": 3, "logo": 3, "icon": 4}
+V = {"css": 23, "js": 15, "config": 14, "calendly": 1, "portal_css": 5, "core": 3, "logo": 3, "icon": 4}
 
 ARROW = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>'
 
@@ -19,7 +19,6 @@ NAV = [
     ("services", "/services", "Services"),
     ("who", "/who-we-help", "Who we help"),
     ("pricing", "/pricing", "Pricing"),
-    ("coaching", "/coaching", "Coaching"),
     ("resources", "/resources", "Resources"),
     ("contact", "/contact", "Contact"),
 ]
@@ -27,18 +26,18 @@ NAV = [
 # name: settings for each generated page
 SITE_PAGES = {
     "index": dict(
-        title="Rare Feature — Social Media Growth & Consulting",
-        desc="Rare Feature is a social media growth and consulting company. We help businesses and content creators build audiences that stop, watch, and buy.",
+        title="Rare Feature — Video, Photography & Social Media",
+        desc="Rare Feature is a media company: music videos, brand and company video, photography, video editing, and social media content for artists, businesses and creators.",
         path="/", home=True, cta=True,
     ),
     "services": dict(
         title="Services — Rare Feature",
-        desc="Social media strategy, short-form content, filming and editing, and one-on-one consulting for businesses and content creators.",
+        desc="Music videos, brand and company video, photography, video editing, monthly social media content, and consulting.",
         path="/services", active="services", cta=True, next=("Who we help", "/who-we-help"),
     ),
     "who-we-help": dict(
         title="Who we help — Rare Feature",
-        desc="Rare Feature works with businesses that want customers from social media, and creators who want to turn their talent into a brand.",
+        desc="Rare Feature works with artists who need visuals, businesses that want customers, and creators building a brand.",
         path="/who-we-help", active="who", cta=True, next=("The process", "/process"),
     ),
     "process": dict(
@@ -48,7 +47,7 @@ SITE_PAGES = {
     ),
     "pricing": dict(
         title="Pricing — Rare Feature",
-        desc="Simple, upfront pricing. A free audit, a one-time Growth Plan, and monthly content packages from $997/mo.",
+        desc="Custom quotes for music videos, brand video, photography and editing, plus monthly social media packages from $997/mo.",
         path="/pricing", active="pricing", cta=True, next=("Questions", "/faq"),
     ),
     "faq": dict(
@@ -122,7 +121,7 @@ SITE_PAGES = {
 }
 
 ORG_JSONLD = """  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Organization","name":"Rare Feature","url":"https://rarefeature.com/","logo":"https://rarefeature.com/assets/favicon.png","email":"cyrus@rareft.com","description":"Social media growth and consulting for businesses and content creators."}
+  {"@context":"https://schema.org","@type":"Organization","name":"Rare Feature","url":"https://rarefeature.com/","logo":"https://rarefeature.com/assets/favicon.png","email":"cyrus@rareft.com","description":"Media company: music videos, brand video, photography, video editing and social media."}
   </script>
 """
 
@@ -184,18 +183,17 @@ def header(p):
       <a href="/" class="brand" aria-label="Rare Feature home"><img src="/assets/logo-lockup.png?v={V["logo"]}" alt="Rare Feature" width="718" height="96"></a>
       <nav class="nav__links" aria-label="Primary">{links}
       </nav>
-      <a href="https://society.rarefeature.com" class="nav__society">The Society <span>Soon</span></a>
       <a href="/client" class="nav__login"{cur("client")}>Client login</a>
-      <a href="/book" class="btn btn--red btn--sm nav__cta"{cur("book")}>Book a call</a>
+      <a href="/contact" class="btn btn--red btn--sm nav__cta">Start a project</a>
       <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
         <span></span><span></span>
       </button>
     </div>
     <div class="mobile-menu" id="mobile-menu" hidden>{mlinks}
-      <a href="https://society.rarefeature.com" class="mobile-menu__society">The Rare Society <span>Soon</span></a>
       <a href="/client">Client login</a>
-      <a href="/book" class="btn btn--red">Book a call</a>
-      <a href="/contact?plan=audit" class="btn btn--line">Get a free audit</a>
+      <a href="/coaching">Coaching</a>
+      <a href="/contact" class="btn btn--red">Start a project</a>
+      <a href="/book" class="btn btn--line">Book a call</a>
       <a href="/process">Process</a>
       <a href="/faq">FAQ</a>
     </div>
@@ -212,9 +210,9 @@ def cta():
       <div class="wrap cta__inner">
         <p class="label">Let’s talk</p>
         <h2 class="display display--xl">Ready to get <em>featured?</em></h2>
-        <p class="head__sub">Start with a free audit of your page, or book a call and talk through your goals. No pressure, no obligation.</p>
+        <p class="head__sub">Tell us about your project, or book a call and talk it through. No pressure, no obligation.</p>
         <div class="cta__actions">
-          <a href="/contact?plan=audit" class="btn btn--red">Get a free audit {ARROW}</a>
+          <a href="/contact" class="btn btn--red">Start a project {ARROW}</a>
           <a href="/book" class="btn btn--glass">Book a call</a>
         </div>
       </div>
@@ -237,13 +235,14 @@ def footer():
   <footer class="footer">
     <div class="wrap">
       <div class="footer__top">
-        <div class="footer__brand"><img src="/assets/logo-full.png?v={V["logo"]}" alt="Rare Feature" width="749" height="449" loading="lazy"><p>Social media growth &amp; consulting<br>for businesses and creators.</p></div>
+        <div class="footer__brand"><img src="/assets/logo-full.png?v={V["logo"]}" alt="Rare Feature" width="749" height="449" loading="lazy"><p>Video, photography &amp; social media<br>for artists, businesses and creators.</p></div>
         <nav aria-label="Footer">
           <p class="footer__k">Explore</p>
           <a href="/">Home</a><a href="/services">Services</a><a href="/who-we-help">Who we help</a><a href="/process">Process</a><a href="/pricing">Pricing</a><a href="/coaching">Coaching</a><a href="/resources">Resources</a><a href="/faq">FAQ</a>
         </nav>
         <div>
           <p class="footer__k">Get started</p>
+          <a href="/contact">Start a project</a>
           <a href="/guide">Free guide</a>
           <a href="/contact?plan=audit">Get a free audit</a>
           <a href="/book">Book a call</a>
