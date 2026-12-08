@@ -27,6 +27,7 @@ const INTEREST = {
   "brand-video": "Brand / company video",
   photography: "Photography",
   editing: "Video editing",
+  remote: "Remote social management",
   audit: "Free Instagram audit",
   "growth-plan": "Growth Plan ($497 one-time)",
   starter: "Starter ($997/mo)",
