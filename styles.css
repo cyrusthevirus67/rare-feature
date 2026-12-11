@@ -893,3 +893,4 @@ body::after { content: ""; position: fixed; inset: 0; z-index: 300; pointer-even
 .feat__remote { margin: 0 0 18px; padding: 14px 16px; border-radius: 12px; border: 1px dashed rgba(255,59,47,.5); background: rgba(255,59,47,.06); font-size: .95rem; color: rgba(255,255,255,.82); }
 .feat__remote b { color: #fff; }
 .feat__remote a { color: var(--red); font-weight: 600; text-decoration: none; }
+.quotes { grid-template-columns: repeat(3, 1fr); } @media (max-width: 1000px) { .quotes { grid-template-columns: 1fr; } }

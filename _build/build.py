@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = Path(__file__).resolve().parent / "pages"
 SITE = "https://rarefeature.com"
-V = {"css": 24, "js": 16, "config": 14, "calendly": 1, "portal_css": 5, "core": 3, "logo": 3, "icon": 4}
+V = {"css": 25, "js": 17, "config": 14, "calendly": 1, "portal_css": 5, "core": 3, "logo": 3, "icon": 4}
 
 ARROW = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>'
 
@@ -27,17 +27,17 @@ NAV = [
 SITE_PAGES = {
     "index": dict(
         title="Rare Feature — Video, Photography & Social Media",
-        desc="Rare Feature is a media company: music videos, brand and company video, photography, video editing, and social media content for artists, businesses and creators.",
+        desc="Rare Feature is a media company: brand and company video, photography, video editing, and social media management for businesses and creators.",
         path="/", home=True, cta=True,
     ),
     "services": dict(
         title="Services — Rare Feature",
-        desc="Music videos, brand and company video, photography, video editing, monthly social media content, and consulting.",
+        desc="Brand and company video, photography, video editing, monthly social media content, and consulting.",
         path="/services", active="services", cta=True, next=("Who we help", "/who-we-help"),
     ),
     "who-we-help": dict(
         title="Who we help — Rare Feature",
-        desc="Rare Feature works with artists who need visuals, businesses that want customers, and creators building a brand.",
+        desc="Rare Feature works with businesses that want customers and creators building a brand.",
         path="/who-we-help", active="who", cta=True, next=("The process", "/process"),
     ),
     "process": dict(
@@ -47,7 +47,7 @@ SITE_PAGES = {
     ),
     "pricing": dict(
         title="Pricing — Rare Feature",
-        desc="Custom quotes for music videos, brand video, photography and editing, plus monthly social media packages from $997/mo.",
+        desc="Custom quotes for brand video, photography and editing, plus monthly social media packages from $997/mo.",
         path="/pricing", active="pricing", cta=True, next=("Questions", "/faq"),
     ),
     "faq": dict(
@@ -121,7 +121,7 @@ SITE_PAGES = {
 }
 
 ORG_JSONLD = """  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Organization","name":"Rare Feature","url":"https://rarefeature.com/","logo":"https://rarefeature.com/assets/favicon.png","email":"cyrus@rareft.com","description":"Media company: music videos, brand video, photography, video editing and social media."}
+  {"@context":"https://schema.org","@type":"Organization","name":"Rare Feature","url":"https://rarefeature.com/","logo":"https://rarefeature.com/assets/favicon.png","email":"cyrus@rareft.com","description":"Media company: brand video, photography, video editing and social media."}
   </script>
 """
 
@@ -235,7 +235,7 @@ def footer():
   <footer class="footer">
     <div class="wrap">
       <div class="footer__top">
-        <div class="footer__brand"><img src="/assets/logo-full.png?v={V["logo"]}" alt="Rare Feature" width="749" height="449" loading="lazy"><p>Video, photography &amp; social media<br>for artists, businesses and creators.</p></div>
+        <div class="footer__brand"><img src="/assets/logo-full.png?v={V["logo"]}" alt="Rare Feature" width="749" height="449" loading="lazy"><p>Video, photography &amp; social media<br>for businesses and creators.</p></div>
         <nav aria-label="Footer">
           <p class="footer__k">Explore</p>
           <a href="/">Home</a><a href="/services">Services</a><a href="/who-we-help">Who we help</a><a href="/process">Process</a><a href="/pricing">Pricing</a><a href="/coaching">Coaching</a><a href="/resources">Resources</a><a href="/faq">FAQ</a>
