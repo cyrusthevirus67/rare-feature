@@ -29,9 +29,9 @@ const INTEREST = {
   remote: "Remote social management",
   audit: "Free Instagram audit",
   "growth-plan": "Growth Plan ($497 one-time)",
-  starter: "Starter ($997/mo)",
-  growth: "Growth ($1,497/mo)",
-  premium: "Premium ($2,497/mo)",
+  starter: "Starter ($900/mo)",
+  growth: "Growth ($1,500/mo)",
+  premium: "Premium ($2,500/mo)",
   strategy: "Strategy Session ($197)",
   coaching: "1:1 Coaching ($397/mo)",
 };

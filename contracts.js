@@ -22,9 +22,9 @@ window.RFContracts = (() => {
   };
 
   const PACKAGES = {
-    Starter: { price: 997, sessions: "1", videos: "8", platforms: "Instagram and Facebook", extras: "" },
-    Growth: { price: 1497, sessions: "2", videos: "12", platforms: "Instagram, Facebook, and TikTok", extras: "Light engagement (responding to comments on posts we publish)" },
-    Premium: { price: 2497, sessions: "4 (weekly)", videos: "16–20", platforms: "Instagram, Facebook, TikTok, and YouTube Shorts", extras: "Engagement on posts we publish\nAd management (ad spend is paid separately by Client)" },
+    Starter: { price: 900, sessions: "1", videos: "8", platforms: "Instagram and Facebook", extras: "" },
+    Growth: { price: 1500, sessions: "2", videos: "12", platforms: "Instagram, Facebook, and TikTok", extras: "Light engagement (responding to comments on posts we publish)" },
+    Premium: { price: 2500, sessions: "4 (weekly)", videos: "16–20", platforms: "Instagram, Facebook, TikTok, and YouTube Shorts", extras: "Engagement on posts we publish\nAd management (ad spend is paid separately by Client)" },
     Custom: { price: "", sessions: "", videos: "", platforms: "", extras: "" },
   };
 

@@ -8,9 +8,9 @@
 
   const PLANS = {
     "Growth Plan": { price_cents: 49700, billing: "one-time", videos_per_month: 0, sessions_per_month: 0, platforms: "Audit + 90-day plan + strategy call" },
-    Starter: { price_cents: 99700, billing: "monthly", videos_per_month: 8, sessions_per_month: 1, platforms: "Instagram, Facebook" },
-    Growth: { price_cents: 149700, billing: "monthly", videos_per_month: 12, sessions_per_month: 2, platforms: "Instagram, Facebook, TikTok" },
-    Premium: { price_cents: 249700, billing: "monthly", videos_per_month: 20, sessions_per_month: 4, platforms: "Instagram, Facebook, TikTok, YouTube Shorts" },
+    Starter: { price_cents: 90000, billing: "monthly", videos_per_month: 8, sessions_per_month: 1, platforms: "Instagram, Facebook" },
+    Growth: { price_cents: 150000, billing: "monthly", videos_per_month: 12, sessions_per_month: 2, platforms: "Instagram, Facebook, TikTok" },
+    Premium: { price_cents: 250000, billing: "monthly", videos_per_month: 20, sessions_per_month: 4, platforms: "Instagram, Facebook, TikTok, YouTube Shorts" },
   };
 
   const STATUS = {
@@ -130,7 +130,7 @@
       { id: uid(), client_id: C1, month: month(-2), headline: "Launch month", summary: "Profile refreshed, content pillars set, and the first batch of videos went live. Baseline numbers recorded for future comparison.", url: "https://example.com/report" },
     ],
     leads: [
-      { id: uid(), name: "Jordan Blake", email: "jordan@blakefitness.co", type: "Business", handle: "@blakefitness", interest: "Growth ($1,497/mo)", message: "We post every day and nothing lands. Can you take a look?", status: "new", created_at: day(-1).toISOString() },
+      { id: uid(), name: "Jordan Blake", email: "jordan@blakefitness.co", type: "Business", handle: "@blakefitness", interest: "Growth ($1,500/mo)", message: "We post every day and nothing lands. Can you take a look?", status: "new", created_at: day(-1).toISOString() },
       { id: uid(), name: "Priya N.", email: "priya@example.com", type: "Content creator", handle: "@priyacooks", interest: "Free Instagram audit", message: "", status: "contacted", created_at: day(-5).toISOString() },
     ],
     agreements: [],
