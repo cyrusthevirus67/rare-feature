@@ -278,7 +278,7 @@ def scripts(p):
     if "guide" in p.get("scripts", []):
         s.append('<script src="/guide.js?v=1"></script>')
     if "checkout" in p.get("scripts", []):
-        s.append('<script src="/checkout.js?v=1"></script>')
+        s.append('<script src="/checkout.js?v=2"></script>')
     return "\n" + "".join(f"  {x}\n" for x in s) + "</body>\n</html>\n"
 
 
