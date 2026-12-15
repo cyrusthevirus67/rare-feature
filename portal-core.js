@@ -9,7 +9,7 @@
   const PLANS = {
     "Growth Plan": { price_cents: 49700, billing: "one-time", videos_per_month: 0, sessions_per_month: 0, platforms: "Audit + 90-day plan + strategy call" },
     Starter: { price_cents: 90000, billing: "monthly", videos_per_month: 8, sessions_per_month: 1, platforms: "Instagram, Facebook" },
-    Growth: { price_cents: 150000, billing: "monthly", videos_per_month: 12, sessions_per_month: 2, platforms: "Instagram, Facebook, TikTok" },
+    Growth: { price_cents: 150000, billing: "monthly", videos_per_month: 16, sessions_per_month: 2, platforms: "Instagram, Facebook, TikTok" },
     Premium: { price_cents: 250000, billing: "monthly", videos_per_month: 20, sessions_per_month: 4, platforms: "Instagram, Facebook, TikTok, YouTube Shorts" },
   };
 

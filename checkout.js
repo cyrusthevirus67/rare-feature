@@ -12,13 +12,13 @@
     growth: {
       name: "Growth", price: "$1,500", per: "/month",
       desc: "More content, more platforms, and hands-on engagement.",
-      list: ["2 filming sessions a month", "12 short videos", "Instagram + Facebook + TikTok", "Captions & scheduling", "Light engagement", "Monthly report"],
+      list: ["2 filming sessions a month", "16 short videos", "Instagram + Facebook + TikTok", "Captions & scheduling", "Light engagement", "Monthly report"],
       terms: "3-month minimum, then month to month. Billed monthly in advance.",
     },
     premium: {
       name: "Premium", price: "$2,500", per: "/month",
       desc: "Full-scale content and paid ads, handled end to end.",
-      list: ["Weekly filming", "16–20 short videos", "All platforms, incl. YouTube Shorts", "Captions, scheduling & engagement", "Ad management (ad spend separate)", "Monthly report"],
+      list: ["Weekly filming", "20+ short videos", "All platforms, incl. YouTube Shorts", "Captions, scheduling & engagement", "Ad management (ad spend separate)", "Monthly report"],
       terms: "3-month minimum, then month to month. Billed monthly in advance.",
     },
     "growth-plan": {
