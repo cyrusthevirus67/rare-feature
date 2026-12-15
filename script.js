@@ -135,6 +135,12 @@ document.querySelectorAll(".reveal").forEach((el, i) => {
 const form = document.getElementById("contact-form");
 if (form) {
   const status = form.querySelector(".form__status");
+  const sendByEmail = (data, failed) => {
+    const body = `Name: ${data.name}\nEmail: ${data.email}\nI am a: ${data.type}\nHandle/site: ${data.handle || "-"}\nInterested in: ${data.interest}\n\n${data.message || ""}`;
+    const href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(`${data.interest} — ${data.name}`)}&body=${encodeURIComponent(body)}`;
+    status.innerHTML = `${failed ? "Our form is having a moment — " : ""}opening your email app with your request filled in. Just hit send. If nothing opens, email <a href="${href}">${CONFIG.email}</a>.`;
+    window.location.href = href;
+  };
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     status.classList.remove("is-error");
@@ -167,17 +173,15 @@ if (form) {
         form.reset();
         status.textContent = "Got it — thanks! We’ll be in touch shortly.";
       } catch {
-        status.textContent = `Something went wrong. Email us directly at ${CONFIG.email}.`;
-        status.classList.add("is-error");
+        // Database unreachable: hand the request to the visitor's email app so it is never lost.
+        sendByEmail(data, true);
       } finally {
         btn.disabled = false;
       }
       return;
     }
     if (!CONFIG.formEndpoint) {
-      const body = `Name: ${data.name}\nEmail: ${data.email}\nI am a: ${data.type}\nHandle/site: ${data.handle || "-"}\nInterested in: ${data.interest}\n\n${data.message || ""}`;
-      window.location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(`${data.interest} — ${data.name}`)}&body=${encodeURIComponent(body)}`;
-      status.textContent = "Opening your email app to send your request…";
+      sendByEmail(data, false);
       return;
     }
 

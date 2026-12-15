@@ -11,7 +11,7 @@ window.RF_CONFIG = {
   },
   // Stripe customer portal login link (Stripe Dashboard → Settings → Billing → Customer portal).
   // Used by the "Manage billing & invoices" button inside the client portal.
-  portal: "https://billing.stripe.com/p/login/7sYaEX72V5Cz1MRawM0RG06",
+  portal: "https://billing.stripe.com/p/login/cNi14n86Z5Cz2QVbAQ0RG00",
   // Supabase project for the client portal (Supabase → Project Settings → API).
   // The anon key is designed to be public; never paste the service_role key here.
   supabase: { url: "https://hjvezrxvrshdlprnalin.supabase.co", anonKey: "sb_publishable_KHYN133iCCSZ8buwdY2FiA_Yoxgr7Ys" },

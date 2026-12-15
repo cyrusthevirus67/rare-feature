@@ -78,7 +78,7 @@ ${label ? `<p style="margin:0 0 14px;font-family:${FONT};font-size:12px;font-wei
 <h1 class="rf-h" style="margin:0 0 20px;font-family:${FONT};font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-0.5px;color:${BRAND.ink};">${heading}</h1>
 ${body}${button}${note}
 </td></tr>
-<tr><td class="rf-pad" bgcolor="#ffffff" style="background:#ffffff;border-top:1px solid ${BRAND.line};border-radius:0 0 16px 16px;padding:22px 40px 26px;font-family:${FONT};font-size:13px;line-height:1.6;color:${BRAND.muted};"><b style="color:${BRAND.ink};">Rare Feature</b> &middot; Social media growth &amp; consulting<br><a href="https://rarefeature.com" style="color:${BRAND.muted};">rarefeature.com</a> &middot; <a href="mailto:cyrus@rareft.com" style="color:${BRAND.muted};">cyrus@rareft.com</a></td></tr>
+<tr><td class="rf-pad" bgcolor="#ffffff" style="background:#ffffff;border-top:1px solid ${BRAND.line};border-radius:0 0 16px 16px;padding:22px 40px 26px;font-family:${FONT};font-size:13px;line-height:1.6;color:${BRAND.muted};"><b style="color:${BRAND.ink};">Rare Feature</b> &middot; Video, photography &amp; social media<br><a href="https://rarefeature.com" style="color:${BRAND.muted};">rarefeature.com</a> &middot; <a href="mailto:cyrus@rareft.com" style="color:${BRAND.muted};">cyrus@rareft.com</a></td></tr>
 </table>
 </td></tr></table>
 </body></html>`;
